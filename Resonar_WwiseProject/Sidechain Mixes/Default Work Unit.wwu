@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{AC9E9DAB-1B72-4368-947D-EC9358AFA3B6}" SchemaVersion="139">
+	<SidechainMixes>
+		<WorkUnit Name="Default Work Unit" ID="{AC9E9DAB-1B72-4368-947D-EC9358AFA3B6}" PersistMode="Standalone"/>
+	</SidechainMixes>
+</WwiseDocument>
